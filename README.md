@@ -104,6 +104,7 @@
 
 ## 👥 팀 프로젝트
 
+- [project-workflow-agent](https://github.com/JuYoung710/project-workflow-agent): 여섯 개의 AI 에이전트가 기획부터 배포까지 소프트웨어 개발을 진행하고, 사용자가 주요 단계를 검토·승인하는 서비스 Orbit (개발 에이전트의 코드 생성과 대화 기반 수정 담당)
 - [routa](https://github.com/JuYoung710/routa): 서울 당일 여행 코스를 추천하는 웹 서비스 (장소 검색, 여행 조건 선택 화면 담당)
 - [faceID](https://github.com/JuYoung710/faceID): 웹캠으로 얼굴을 등록하고 전이학습 모델로 실시간 식별하는 과제 (데이터셋 추가, EfficientNet 실험 담당)
 - [X_project-main](https://github.com/JuYoung710/X_project-main): React와 Express로 만든 게시판 (댓글 수정·삭제, 버튼 표시, URL 복사 담당)

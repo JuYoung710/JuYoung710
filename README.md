@@ -75,21 +75,21 @@
 
 ## 📂 대표 프로젝트
 
+### 🤖 project-workflow-agent
+> 여섯 개의 AI 에이전트가 기획부터 배포까지 소프트웨어 개발을 진행하고, 사용자가 주요 단계를 검토·승인하는 서비스 Orbit (개발 에이전트의 코드 생성과 대화 기반 수정 담당)
+
+`Python` `LangGraph` `FastAPI` `React` `SQLite` `Docker`
+
+[저장소](https://github.com/JuYoung710/project-workflow-agent)
+
+---
+
 ### 📈 Option_Price
 > 무배당 유럽형 옵션을 세 가지 방법으로 가격하고 QuantLib으로 검증한 Python 라이브러리
 
 `Python` `NumPy` `SciPy` `QuantLib` `pytest`
 
 [저장소](https://github.com/JuYoung710/Option_Price)
-
----
-
-### 🔎 LSTM_FDS
-> 출금계좌별 거래 이력을 LSTM으로 학습해 금융 이상거래를 탐지한 프로젝트 (검증 Recall 99.29%)
-
-`Python` `PyTorch` `LSTM` `pandas` `scikit-learn`
-
-[저장소](https://github.com/JuYoung710/LSTM_FDS)
 
 ---
 
@@ -102,12 +102,12 @@
 
 ---
 
-### 🤖 project-workflow-agent
-> 여섯 개의 AI 에이전트가 기획부터 배포까지 소프트웨어 개발을 진행하고, 사용자가 주요 단계를 검토·승인하는 서비스 Orbit (개발 에이전트의 코드 생성과 대화 기반 수정 담당)
+### 🔎 LSTM_FDS
+> 출금계좌별 거래 이력을 LSTM으로 학습해 금융 이상거래를 탐지한 프로젝트 (검증 Recall 99.29%)
 
-`Python` `LangGraph` `FastAPI` `React` `SQLite` `Docker`
+`Python` `PyTorch` `LSTM` `pandas` `scikit-learn`
 
-[저장소](https://github.com/JuYoung710/project-workflow-agent)
+[저장소](https://github.com/JuYoung710/LSTM_FDS)
 
 ---
 

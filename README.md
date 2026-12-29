@@ -93,12 +93,12 @@
 
 ---
 
-### 💬 Transformer_Malicious-comment-detection
-> KLUE BERT를 미세조정해 한국어 악성 댓글을 분류한 프로젝트 (테스트 F1 0.8020)
+### 🛡️ PE-Mal-Program
+> 팀 프로젝트. Windows PE 파일을 정적 분석해 악성 여부와 유형을 분류하는 웹 애플리케이션 (모델 학습 실행)
 
-`Python` `KLUE BERT` `Hugging Face` `PyTorch`
+`Python` `Jupyter Notebook` `React` `FastAPI` `XGBoost` `MalConv2`
 
-[저장소](https://github.com/JuYoung710/Transformer_Malicious-comment-detection)
+[저장소](https://github.com/JuYoung710/PE-Mal-Program)
 
 ---
 

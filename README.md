@@ -6,7 +6,7 @@
 
 <div align="center">
 
-**수학 전공, 경제학 부전공.** 옵션 가격결정, 금융 이상거래 탐지, 한국어 악성 댓글 분류 프로젝트를 정리해 두었습니다.
+**수학 전공, 경제학 부전공.** AI 에이전트 개발 서비스 Orbit, Windows 악성코드 탐지, 옵션 가격결정 프로젝트를 정리해 두었습니다.
 
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=tistory&logoColor=white)](https://jju71.tistory.com/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/40704b3d5d7b81a9ad35efc005ca5952)

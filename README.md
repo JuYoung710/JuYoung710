@@ -75,6 +75,15 @@
 
 ## 📂 대표 프로젝트
 
+### 🤖 project-workflow-agent
+> 여섯 개의 AI 에이전트가 기획부터 배포까지 소프트웨어 개발을 진행하고, 사용자가 주요 단계를 검토·승인하는 서비스 Orbit (개발 에이전트의 코드 생성과 대화 기반 수정 담당)
+
+`Python` `LangGraph` `FastAPI` `React` `SQLite` `Docker`
+
+[저장소](https://github.com/JuYoung710/project-workflow-agent)
+
+---
+
 ### 📈 Option_Price
 > 무배당 유럽형 옵션을 세 가지 방법으로 가격하고 QuantLib으로 검증한 Python 라이브러리
 
@@ -84,30 +93,21 @@
 
 ---
 
+### 🛡️ PE-Mal-Program
+> 팀 프로젝트. Windows PE 파일을 정적 분석해 악성 여부와 유형을 분류하는 웹 애플리케이션 (모델 학습 실행)
+
+`Python` `Jupyter Notebook` `React` `FastAPI` `XGBoost` `MalConv2`
+
+[저장소](https://github.com/JuYoung710/PE-Mal-Program)
+
+---
+
 ### 🔎 LSTM_FDS
 > 출금계좌별 거래 이력을 LSTM으로 학습해 금융 이상거래를 탐지한 프로젝트 (검증 Recall 99.29%)
 
 `Python` `PyTorch` `LSTM` `pandas` `scikit-learn`
 
 [저장소](https://github.com/JuYoung710/LSTM_FDS)
-
----
-
-### 💬 Transformer_Malicious-comment-detection
-> KLUE BERT를 미세조정해 한국어 악성 댓글을 분류한 프로젝트 (테스트 F1 0.8020)
-
-`Python` `KLUE BERT` `Hugging Face` `PyTorch`
-
-[저장소](https://github.com/JuYoung710/Transformer_Malicious-comment-detection)
-
----
-
-### 🤖 project-workflow-agent
-> 여섯 개의 AI 에이전트가 기획부터 배포까지 소프트웨어 개발을 진행하고, 사용자가 주요 단계를 검토·승인하는 서비스 Orbit (개발 에이전트의 코드 생성과 대화 기반 수정 담당)
-
-`Python` `LangGraph` `FastAPI` `React` `SQLite` `Docker`
-
-[저장소](https://github.com/JuYoung710/project-workflow-agent)
 
 ---
 
